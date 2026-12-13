@@ -1,0 +1,35 @@
+{
+  "model": "Random Forest Regressor",
+  "features": [
+    "previous_gwl",
+    "gap_days",
+    "month_sin",
+    "month_cos",
+    "Latitude",
+    "Longitude"
+  ],
+  "train_period": "1996-2016",
+  "test_period": "2017-2020",
+  "train_samples": 84333,
+  "test_samples": 19354,
+  "mae_m": 1.9994809184095501,
+  "rmse_m": 3.203057132413401,
+  "r2": 0.6366493047606747,
+  "interpretation": "Retrospective one-step-ahead estimate of the next recorded observation, not a live groundwater forecast.",
+  "baseline_previous_observation": {
+    "mae_m": 2.9665526506148603,
+    "rmse_m": 4.44132546946293,
+    "r2": 0.3014108666689225
+  },
+  "ridge_regression": {
+    "mae_m": 2.2810976836246777,
+    "rmse_m": 3.467453147529808,
+    "r2": 0.5741880666929298
+  },
+  "random_forest": {
+    "mae_m": 1.9994809184095501,
+    "rmse_m": 3.203057132413401,
+    "r2": 0.6366493047606747
+  },
+  "note": "Chronological holdout on target observations from 2017-2020. The previous-observation baseline uses the last available measurement. These are retrospective estimates and do not establish current groundwater conditions."
+}
